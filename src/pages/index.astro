@@ -4,15 +4,15 @@ import FluidField from '../components/FluidField.astro';
 import { products } from '../data/products';
 
 const SUPPORT_EMAIL = 'admin@tidox.online';
-const PLAY_DEVELOPER = 'https://play.google.com/store/apps/developer?id=Tidox';
+const PLAY_DEVELOPER = 'https://play.google.com/store/apps/developer?id=Tidox&referrer=utm_source%3Dtidox.online%26utm_medium%3Dweb%26utm_campaign%3Dhome';
 
 /* Every claim on this page has to survive a reader who then opens the privacy
  * policy. Anything the apps actually send off the device is named here. */
 const onDevice = [
   'Files you open, record, scan or transcribe. Transcription runs on the device with a local Whisper model, so audio is not uploaded.',
-  'Your playlists, notes, tasks, flashcards and clipboard history.',
+  'Your notes, tasks, flashcards and clipboard history.',
   'App lock PINs, patterns and fingerprint settings.',
-  'Anything an app saves for later. There is no Tidox account and no cloud sync, so there is nowhere for it to go.',
+  'There is no Tidox account and no cloud sync.',
 ];
 
 const offDevice = [
@@ -22,6 +22,11 @@ const offDevice = [
     why: 'Free versions show ads. The ad request carries the usual advertising identifiers, which you can reset or limit in Android settings.',
     // Kept out of the hero summary card; the full "Leaves your phone" section below still lists it.
     inSummary: false,
+  },
+  {
+    what: 'Usage statistics',
+    who: 'PostHog, Firebase Analytics',
+    why: 'Many apps report events such as which screen or feature was used, to see what works. Each app page says what that app sends.',
   },
   {
     what: 'Crash reports',
@@ -56,26 +61,26 @@ const surfaces = [
 const commitments = [
   {
     title: 'Your content is not the product',
-    body: 'The files, recordings and notes you create in a Tidox app are never uploaded, sold or shared. What leaves the device is listed above, in full.',
+    body: 'The files, recordings and notes you create in a Tidox app are never uploaded, sold or shared.',
   },
   {
     title: 'No account, no sign-in',
     body: 'No Tidox app asks you to register. There is no password to lose and no profile to delete, because none is created.',
   },
   {
-    title: 'Paying removes the ads',
-    body: 'Premium versions are a one-time purchase that switches the ads off. Nothing else changes, and the free version is not crippled to push the upgrade.',
+    title: 'Paid options',
+    body: 'Some apps sell an in-app purchase or a separate paid version. They remove ads, and some add features.',
   },
   {
     title: 'Uninstalling ends it',
-    body: 'App data lives on the device. Removing the app removes it. Nothing is kept on a server waiting for you to come back.',
+    body: 'App data lives on the device and removing the app removes it. Usage statistics and crash reports already sent stay with the services that received them.',
   },
 ];
 ---
 
 <BaseLayout
   title="Tidox - Your files never leave your phone"
-  description="Tidox apps run on your device, not on our servers. Exactly what stays on your phone, what leaves it, how the apps are funded, and how to reach a person."
+  description="Tidox apps work on your files on your device. Exactly what stays on your phone, what leaves it, how the apps are funded, and how to reach a person."
   canonical="https://tidox.online/"
 >
   <main class="pt-16">
@@ -90,11 +95,11 @@ const commitments = [
             Your files never<br /><span class="text-gradient">leave your phone.</span>
           </h1>
           <p class="text-lg sm:text-xl text-text-secondary max-w-xl mt-6 leading-relaxed">
-            {products.length} Android apps that run entirely on the device — media players,
+            {products.length} Android apps that work on your files on the device: media players,
             on-device AI tools, and utilities that each do one job — plus a daily
             intelligence brief and a catalog of award-winning books on the web. No Tidox
-            server holds your data, because there is none. Here is exactly what that
-            means, and what still leaves the phone.
+            server stores your files. Here is what that means, and what still
+            leaves the phone.
           </p>
           <div class="mt-10 flex flex-col sm:flex-row gap-3">
             <a

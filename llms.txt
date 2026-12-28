@@ -1,0 +1,43 @@
+# Tidox
+
+> Tidox makes 30 free Android apps: media players, document and audio tools, small utilities and a coloring game for children. No Tidox app asks you to create a Tidox account.
+
+## Free Android apps
+
+- [Tidox Alarm](https://tidox.online/alarm/): Alarm clock with wake-up challenges and sleep sounds. Free, no ads, Android 8.0+.
+- [Tidox Locker](https://tidox.online/app-locker/): Lock your apps with a PIN or fingerprint. Free with ads, Android 6.0+.
+- [File Transfer — Tidox Beam](https://tidox.online/beam/): Device to device file sending on your own Wi-Fi. Free with ads, Android 8.0+.
+- [Phone Cleaner — Tidox](https://tidox.online/cleaner/): See what fills your storage and delete what you choose. Free with ads, Android 7.0+.
+- [Clipboard Manager - Tidox](https://tidox.online/clipboard/): Find the text you copied earlier. Free with ads, Android 8.0+.
+- [Colorful World: Paint 3D](https://tidox.online/colorful-world/): Color a page and watch it come alive in 3D. Free, no ads, Android 7.0+.
+- [Baby Tracker — Daily Companion](https://tidox.online/daily-companion/): A day by day guide to your baby's first year. Free with ads, Android 8.0+.
+- [Flashcards - Study & Review](https://tidox.online/flashcards/): Study your own cards with FSRS spaced repetition. Free with ads, Android 7.0+.
+- [App Monitor — Tidox Guardian](https://tidox.online/guardian/): Check what your installed apps are allowed to do. Free with ads, Android 9.0+.
+- [Guitar Tuner - Chromatic](https://tidox.online/guitar-tuner/): Chromatic tuner for guitar, bass and ukulele. Free with ads, Android 8.0+.
+- [Offline Chat — Tidox Kora](https://tidox.online/kora/): Nearby chat that works without internet. Free with ads, Android 8.0+.
+- [Tidox Local: Offline AI Chat](https://tidox.online/local/): An AI chat model that runs on your phone. Free with ads, Android 8.0+.
+- [Lucid - AI Scam & Fake Detect](https://tidox.online/lucid/): Check a suspicious message before you act. Free with ads, Android 8.0+.
+- [Offline Audio Player — Tidox](https://tidox.online/offline-audio/): Play and organize the audio files on your phone. Free with ads, Android 8.0+.
+- [PDF Reader & Viewer — Tidox](https://tidox.online/pdf-reader/): Open, read and listen to your PDF files. Free with ads, Android 6.0+.
+- [Piano Keyboard — Tidox](https://tidox.online/piano/): On-screen piano, lessons and songs to play along. Free with ads, Android 8.0+.
+- [IPTV Player - Live TV & M3U](https://tidox.online/player/): Play your own M3U playlists on your phone, TV or Chromecast. Free with ads, Android 7.0+.
+- [Tidox Prompt: AI Prompt Vault](https://tidox.online/prompt/): Keep your best AI prompts ready to reuse. Free with ads, Android 8.0+.
+- [QR Scanner & Barcode — Tidox](https://tidox.online/qr-scanner/): Scan codes and see where a link goes before opening it. Free with ads, Android 6.0+.
+- [Tidox Reader: Listen to Books](https://tidox.online/reader/): Read your books, or have them read to you. Free with ads, Android 8.0+.
+- [Screen Recorder - Tidox](https://tidox.online/recording/): Record your screen with sound, then trim and share. Free with ads, Android 7.0+.
+- [Universal TV Remote — Tidox](https://tidox.online/remote-control/): Infrared TV remote for phones with an IR blaster. Free with ads, Android 8.0+.
+- [Document Scanner — Tidox](https://tidox.online/scanner/): Scan paper to PDF and copy the text from it. Free with ads, Android 6.0+.
+- [Private Secure Browser](https://tidox.online/secure-browser/): Blocks trackers and clears cookies at the next start. Free with ads, Android 7.0+.
+- [Baby Monitor — Tidox Sentinel](https://tidox.online/sentinel/): Turn a spare phone into a Wi-Fi camera (video only). Free with ads, Android 8.0+.
+- [Sound Meter (dB) — Tidox](https://tidox.online/sound-meter/): Live microphone levels and peaks, for comparing noise. Free with ads, Android 8.0+.
+- [To-Do List & Tasks — Tidox](https://tidox.online/task-manager/): Projects, reminders and repeating tasks. Free with ads, Android 8.0+.
+- [VoxaNotes: Voice to Text](https://tidox.online/transcript/): Speech to text that runs on your phone. Free with ads, Android 8.1+.
+- [Voice Recorder - Tidox](https://tidox.online/voice-memo/): Record, organize and share voice memos. Free with ads, Android 7.0+.
+- [VR 360 Video Player - Tidox](https://tidox.online/vr-player/): Watch and test 360, VR180 and 3D video. Free with ads, Android 7.0+.
+
+## More
+
+- [All apps](https://tidox.online/apps/)
+- [Pricing](https://tidox.online/pricing/)
+- [Privacy policy](https://tidox.online/privacy/)
+- [Contact](https://tidox.online/contact/)

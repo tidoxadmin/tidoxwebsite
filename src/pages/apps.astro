@@ -10,12 +10,12 @@ import {
 } from '../data/products';
 
 const bySlug = (slug: string) => products.find((p) => p.slug === slug)!;
-const featured = ['player', 'lucid', 'local', 'kora', 'remote-control', 'transcript'].map(bySlug);
+const featured = ['player', 'vr-player', 'local', 'pdf-reader', 'scanner', 'transcript'].map(bySlug);
 const [hero, ...rest] = featured;
 ---
 
 <BaseLayout
-  title="Tidox - Privacy-First Mobile Apps for Modern Life"
+  title="Tidox Android apps: players, tools and utilities"
   description="Discover Tidox's innovative Android apps: Media Player, Universal Remote, Guitar Tuner, AI Transcription, Screen Recorder, Scam Detector, Mesh Messaging, and more."
   canonical="https://tidox.online/apps/"
 >
@@ -27,7 +27,7 @@ const [hero, ...rest] = featured;
           Your phone.<br /><span class="text-gradient">Your rules.</span>
         </h1>
         <p class="text-lg sm:text-xl text-text-secondary max-w-2xl mx-auto mt-6 leading-relaxed">
-          {products.length} privacy-first Android apps — streaming, on-device AI, tools. No accounts, no tracking, free at the core.
+          {products.length} Android apps for media, documents, audio and everyday tasks. No Tidox account. Free to download, most with ads.
         </p>
         <div class="mt-10 flex flex-col sm:flex-row gap-3 justify-center">
           <a
@@ -88,7 +88,7 @@ const [hero, ...rest] = featured;
           <!-- Privacy statement tile -->
           <div class="tile flex-col col-span-2 p-6 sm:p-8 justify-center bg-[color:var(--color-background-red)]">
             <p class="text-xl sm:text-2xl font-medium font-[family-name:var(--font-display)] leading-snug">
-              Everything runs <span class="text-gradient">on your device</span>. No sign-up, no cloud, no tracking.
+              Your files are <span class="text-gradient">not uploaded</span> to Tidox, and no app asks for a Tidox account.
             </p>
           </div>
         </div>
@@ -139,7 +139,7 @@ const [hero, ...rest] = featured;
           Pick your first app.<br /><span class="text-gradient">It’s free.</span>
         </h2>
         <p class="text-lg text-text-secondary max-w-2xl mx-auto mt-6 mb-10">
-          Every core feature is free. No accounts, no trials, no strings attached.
+          Free to download. Most free versions show ads. Each app page says what it can and cannot do.
         </p>
         <a
           href="/player/"
